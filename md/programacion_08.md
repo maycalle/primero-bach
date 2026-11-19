@@ -6,13 +6,15 @@ En este apartado aprenderemos cómo **definir funciones**, **pasarles parámetro
 
 ## 1. ¿Qué es una Función?
 
-Una **función** es un bloque de código reutilizable que realiza una tarea específica. Permite organizar el código de manera más clara, evitando la repetición de instrucciones y facilitando su comprensión y mantenimiento.
+Una **función** es un bloque de código que realiza una tarea específica y al que podemos llamar desde distintas partes de un programa.
+
+Por ejemplo, si en un programa necesitamos mostrar un saludo varias veces, podemos escribir las instrucciones correspondientes cada vez o crear una función que se encargue de hacerlo.
 
 **Ventajas de usar funciones**
 
-* **Reutilización**: permiten usar el mismo código en varios lugares del programa.
-* **Organización**: ayudan a dividir el código en secciones más manejables.
-* **Mantenimiento**: si hay errores, es más fácil localizarlos y corregirlos.
+* **Reutilización:** podemos ejecutar el mismo código tantas veces como necesitemos sin tener que repetirlo.
+* **Organización:** permiten dividir un problema grande en tareas más pequeñas y fáciles de entender.
+* **Mantenimiento:** facilitan la localización y corrección de errores, ya que cada función realiza una tarea concreta.
 
 ## 2. Definición de una función
 
@@ -20,14 +22,17 @@ En Python, se define una función usando la palabra clave `def`. Su sintaxis es 
 
 ```py
 def nombre_funcion(parámetros):
-    # Cuerpo de la función
+    # Instrucciones que realiza la función
     return valor_de_retorno
 ```
 
-* **def:** palabra clave para definir la función.
-* **nombre_funcion:** nombre que le damos a la función.
-* **parámetros:** variables que la función puede recibir (opcional).
+* **def:** palabra reservada que indica que vamos a definir una función.
+* **nombre_funcion:** nombre que elegimos para identificarla.
+* **():** paréntesis que pueden contener los parámetros que recibe la función.
+* **parámetros:** variables que la función necesita para realizar su tarea (opcional).
 * **return:** devuelve un resultado (opcional, pero útil).
+
+Es importante respetar la indentación: las instrucciones que forman parte de la función deben estar desplazadas hacia la derecha.
 
 ### 2.1 Ejemplo básico
 
@@ -36,7 +41,7 @@ def saludar():
     print("¡Hola, bienvenido!")
 ```
 
-Para llamar a la función, simplemente escribimos su nombre:
+Al definir una función, Python no la ejecuta automáticamente. Para ejecutarla hay que llamar a la función escribiendo su nombre seguido de paréntesis: 
 
 ```py
 saludar()  # Esto imprimirá "¡Hola, bienvenido!"
