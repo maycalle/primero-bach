@@ -170,14 +170,17 @@ prueba()  # Imprime 10
 
 ## 6. Es tu turno
 
-1. Escribir una función a la que se le pase una cadena <nombre> y muestre por pantalla el saludo ¡hola <nombre>!
+**Ejercicio 1.** Escribe una función a la que se le pase un nombre y muestre por pantalla el saludo ¡hola <nombre>!
    
-2. Escribir una función que reciba una muestra de números en una lista y devuelva su media.
+**Ejercicio 2.** Escribe una función que reciba una muestra de números en una lista y devuelva su media.
 
     ```py
     media([4, 5, 6, 7, 8])  # Esto devolverá 6.0
     ```
-3. Escribir una función que reciba un número entero positivo y devuelva su factorial.
+
+¿Qué ocurre si la lista está vacía? Haz que la función devuelva 0 cuando reciba una lista vacía.
+
+**Ejercicio 3.** Escribir una función que reciba un número entero positivo y devuelva su factorial.
 
     Pista: El factorial de un número n se calcula multiplicando todos los números enteros desde 1 hasta n. Por ejemplo, el factorial de 5 es 5 * 4 * 3 * 2 * 1 = 120.
 
