@@ -170,9 +170,31 @@ prueba()  # Imprime 10
 
 ## 6. Es tu turno
 
-**Ejercicio 1.** Escribe una función a la que se le pase un nombre y muestre por pantalla el saludo ¡hola <nombre>!
+**Ejercicio 1. Personalizando saludos**. Crea un programa llamado `saludos.py` que:
+
+- Defina una función `saludar(nombre)` que reciba el nombre de una persona.
+- La función debe mostrar por pantalla el mensaje: `¡Hola, nombre! Bienvenido/a`.
+- Llama a la función al menos tres veces, utilizando nombres diferentes.
+
+**Reto adicional:**  modifica la función para que, si no se proporciona ningún nombre, utilice el valor "invitado" por defecto. Comprueba que funciona tanto llamándola con un nombre como sin argumentos.
+
+**Ejercicio 2. Calculando descuentos**. Una tienda online necesita calcular el precio final de sus productos después de aplicar un descuento. Crea un programa llamado `descuentos.py` que:
+
+- Defina una función `calcular_precio(precio, descuento=10)` que reciba el precio original y el porcentaje de descuento.
+- La función debe calcular y devolver el precio final, sin mostrarlo por pantalla.
+- Llama a la función para calcular:
+  - Un producto de 100 € aplicando el descuento por defecto.
+  - Un producto de 80 € aplicando un descuento del 25 %.
+- Guarda los resultados en variables y muéstralos por pantalla.
+
+***Ejemplo de ejecución:***
+
+Precio final del primer producto: 90.0 €
+Precio final del segundo producto: 60.0 €
+
+**Reto adicional:** crea una función `mostrar_precio(precio)` que reciba el precio final y lo muestre con un mensaje informativo. Utiliza el resultado devuelto por `calcular_precio()` como argumento de esta nueva función.
    
-**Ejercicio 2.** Escribe una función que reciba una muestra de números en una lista y devuelva su media.
+**Ejercicio 3.** Escribe una función que reciba una muestra de números en una lista y devuelva su media.
 
     ```py
     media([4, 5, 6, 7, 8])  # Esto devolverá 6.0
@@ -180,7 +202,7 @@ prueba()  # Imprime 10
 
 ¿Qué ocurre si la lista está vacía? Haz que la función devuelva 0 cuando reciba una lista vacía.
 
-**Ejercicio 3.** Escribir una función que reciba un número entero positivo y devuelva su factorial.
+**Ejercicio 4.** Escribir una función que reciba un número entero positivo y devuelva su factorial.
 
     Pista: El factorial de un número n se calcula multiplicando todos los números enteros desde 1 hasta n. Por ejemplo, el factorial de 5 es 5 * 4 * 3 * 2 * 1 = 120.
 
@@ -188,13 +210,13 @@ prueba()  # Imprime 10
     factorial(5)  # Esto devolverá 120
     ```
    
-4. Crea una función que tome un número entero y retorne **True** si es par, y **False** si es impar.
+**Ejercicio 5.** Crea una función que tome un número entero y retorne **True** si es par, y **False** si es impar.
 
     ```py
     es_par(4)  # Esto devolverá True
     es_par(7)  # Esto devolverá False
     ```
-5. **Gestión de una lista de la compra**. Crea un programa que tenga funciones para:
+**Ejercicio 6. Gestión de una lista de la compra**. Crea un programa que tenga funciones para:
 
    - añadir_producto(lista, producto)
    - eliminar_producto(lista, producto)
@@ -203,7 +225,7 @@ prueba()  # Imprime 10
 
     El programa debe mostrar un menú para que el usuario elija qué acción realizar.
 
-6. **Generador de contraseñas**. Crea las siguientes funciones:
+**Ejercicio 7. Generador de contraseñas**. Crea las siguientes funciones:
 
    - generar_contraseña(longitud):genere una contraseña aleatoria usando letras y números.
    - es_segura(contraseña): devuelva True si tiene al menos 8 caracteres, una mayúscula, una minúscula y un número.
@@ -216,7 +238,7 @@ prueba()  # Imprime 10
     - `islower()` → devuelve `True` si el carácter es una letra minúscula.
     - `isdigit()` → devuelve `True` si el carácter es un dígito numérico (0–9).
 
-7. **El juego del ahorcado**. En este ejercicio, vamos a programar una versión sencilla del juego en Python, usando funciones para organizar el código. No será necesario dibujar el ahorcado; basta con contar los intentos restantes y mostrar el progreso de la palabra.
+**Ejercicio 8. El juego del ahorcado**. En este ejercicio, vamos a programar una versión sencilla del juego en Python, usando funciones para organizar el código. No será necesario dibujar el ahorcado; basta con contar los intentos restantes y mostrar el progreso de la palabra.
 
    - El programa elegirá una palabra al azar de una lista de palabras y el jugador deberá adivinarla introduciendo letras.
    - Cada vez que el jugador acierte una letra, se mostrará su posición en la palabra.
@@ -243,15 +265,4 @@ prueba()  # Imprime 10
      - Puedes guardar las letras acertadas y también las falladas para informar al jugador.
      - Recuerda que puedes usar bucles para recorrer la palabra y mostrar su progreso.
 
-
-8. **Conversión entre decimal y binario**.
-* Escribe una función que convierta un número decimal en su equivalente binario.
-* Escribe otra función que convierta un número binario en su equivalente decimal.
-
-    Pista: Para convertir un número decimal a binario, puedes dividir el número entre 2 repetidamente y registrar los restos. Para la conversión inversa (binario a decimal), cada dígito binario representa una potencia de 2 (de derecha a izquierda, el primer dígito es 2^0, el segundo es 2^1, y así sucesivamente).
-
-    ```py
-    decimal_a_binario(10)  # Esto devolverá '1010'
-    binario_a_decimal('1010')  # Esto devolverá 10
-    ```
 

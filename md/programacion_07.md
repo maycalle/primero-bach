@@ -336,7 +336,7 @@ Ana aparecería antes que Marcos en la lista.
 
 *Conceptos:* `strip()`, `lower()` y operadores de comparación.
 
-### Ejercicio 9. Detectando palíndromos
+**Ejercicio 9. Detectando palíndromos**
 
 Un palíndromo es una palabra que se lee igual de izquierda a derecha que de derecha a izquierda.
 
